@@ -16,7 +16,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 190,
     "startupCount": 170,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "conf-ivs-kyoto-2027",
@@ -35,7 +35,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 380,
     "startupCount": 350,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "conf-sushi-tech-2027",
@@ -54,7 +54,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 550,
     "startupCount": 500,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "conf-icc-fukuoka-2027",
@@ -73,7 +73,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 160,
     "startupCount": 150,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "conf-deeptech-venture-summit-2027",
@@ -92,7 +92,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 120,
     "startupCount": 85,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "conf-care-show-japan-2027",
@@ -111,7 +111,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 380,
     "startupCount": 88,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "tbs-japan-build",
@@ -127,7 +127,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 650,
     "startupCount": 88,
-    "lastCrawledAt": "2026-11-30T00:59:43.025035+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:46.357634+00:00"
   },
   {
     "id": "conf-plug-and-play-japan-2026-winter",
@@ -146,7 +146,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 110,
     "startupCount": 105,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "tbs-robot-week",
@@ -162,7 +162,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 290,
     "startupCount": 78,
-    "lastCrawledAt": "2026-11-30T00:59:43.025032+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:46.357632+00:00"
   },
   {
     "id": "conf-ils-2026",
@@ -182,7 +182,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 174,
     "startupCount": 174,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "venue-pacifico-smart-energy-2027",
@@ -201,7 +201,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 850,
     "startupCount": 125,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "venue-intex-monodukuri-2027",
@@ -220,7 +220,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 1100,
     "startupCount": 140,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "cal-station-ai-monthly-pitch-2027",
@@ -242,7 +242,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 6,
     "startupCount": 6,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "cal-quintbridge-kansai-demo-2026",
@@ -264,7 +264,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 7,
     "startupCount": 7,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "cal-shibuya-qws-pitch-2026",
@@ -286,7 +286,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 6,
     "startupCount": 6,
-    "lastCrawledAt": "2026-11-30 00:59:43"
+    "lastCrawledAt": "2026-12-01 08:47:46"
   },
   {
     "id": "mkm-8953",
@@ -301,7 +301,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158866+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353562+00:00"
   },
   {
     "id": "mkm-8941",
@@ -316,7 +316,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158832+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353533+00:00"
   },
   {
     "id": "mkm-8990",
@@ -331,7 +331,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158849+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353548+00:00"
   },
   {
     "id": "mkm-8977",
@@ -346,7 +346,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158814+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353519+00:00"
   },
   {
     "id": "mkm-8913",
@@ -361,7 +361,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158719+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353471+00:00"
   },
   {
     "id": "mkm-8981",
@@ -376,7 +376,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158774+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353488+00:00"
   },
   {
     "id": "mkm-8942",
@@ -391,7 +391,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158796+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353503+00:00"
   },
   {
     "id": "mkm-8949",
@@ -406,7 +406,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158700+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353444+00:00"
   },
   {
     "id": "mkm-8943",
@@ -421,7 +421,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158678+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353409+00:00"
   },
   {
     "id": "mkm-8946",
@@ -436,7 +436,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158656+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353387+00:00"
   },
   {
     "id": "mkm-8933",
@@ -451,7 +451,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158635+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353369+00:00"
   },
   {
     "id": "mkm-8959",
@@ -466,7 +466,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158588+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353332+00:00"
   },
   {
     "id": "mkm-8968",
@@ -481,7 +481,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158615+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353353+00:00"
   },
   {
     "id": "mkm-8911",
@@ -496,7 +496,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158548+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353298+00:00"
   },
   {
     "id": "mkm-8922",
@@ -511,7 +511,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158569+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353315+00:00"
   },
   {
     "id": "mkm-8923",
@@ -526,7 +526,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158525+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353278+00:00"
   },
   {
     "id": "mkm-8924",
@@ -541,7 +541,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158504+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353262+00:00"
   },
   {
     "id": "mkm-8961",
@@ -556,7 +556,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158481+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353242+00:00"
   },
   {
     "id": "mkm-8921",
@@ -571,7 +571,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158454+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353218+00:00"
   },
   {
     "id": "mkm-8956",
@@ -586,6 +586,6 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-11-30T00:59:42.158410+00:00"
+    "lastCrawledAt": "2026-12-01T08:47:45.353177+00:00"
   }
 ]
