@@ -16,7 +16,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 190,
     "startupCount": 170,
-    "lastCrawledAt": "2026-12-03 20:02:09"
+    "lastCrawledAt": "2026-12-05 01:28:11"
   },
   {
     "id": "conf-ivs-kyoto-2027",
@@ -35,7 +35,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 380,
     "startupCount": 350,
-    "lastCrawledAt": "2026-12-03 20:02:09"
+    "lastCrawledAt": "2026-12-05 01:28:11"
   },
   {
     "id": "conf-sushi-tech-2027",
@@ -54,7 +54,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 550,
     "startupCount": 500,
-    "lastCrawledAt": "2026-12-03 20:02:09"
+    "lastCrawledAt": "2026-12-05 01:28:11"
   },
   {
     "id": "conf-icc-fukuoka-2027",
@@ -73,7 +73,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 160,
     "startupCount": 150,
-    "lastCrawledAt": "2026-12-03 20:02:09"
+    "lastCrawledAt": "2026-12-05 01:28:11"
   },
   {
     "id": "conf-deeptech-venture-summit-2027",
@@ -92,7 +92,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 120,
     "startupCount": 85,
-    "lastCrawledAt": "2026-12-03 20:02:09"
+    "lastCrawledAt": "2026-12-05 01:28:11"
   },
   {
     "id": "conf-care-show-japan-2027",
@@ -111,7 +111,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 380,
     "startupCount": 88,
-    "lastCrawledAt": "2026-12-03 20:02:09"
+    "lastCrawledAt": "2026-12-05 01:28:11"
   },
   {
     "id": "tbs-japan-build",
@@ -127,7 +127,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 650,
     "startupCount": 88,
-    "lastCrawledAt": "2026-12-03T20:02:09.004658+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.875767+00:00"
   },
   {
     "id": "conf-plug-and-play-japan-2026-winter",
@@ -146,43 +146,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 110,
     "startupCount": 105,
-    "lastCrawledAt": "2026-12-03 20:02:09"
-  },
-  {
-    "id": "tbs-robot-week",
-    "title": "Japan Robot Week 2026",
-    "venue": "東京ビッグサイト",
-    "hall": "東4-6ホール",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-04",
-    "officialUrl": "https://biz.nikkan.co.jp/eve/s-robot/",
-    "description": "サービスロボット、点検ドローン、自動搬送車(AGV/AMR)、協働ロボット、災害対応ロボットの専門展示会。",
-    "organizer": "一般社団法人日本ロボット工業会 / 日刊工業新聞社",
-    "startupRelevanceScore": 5,
-    "status": "出展社公表済",
-    "exhibitorCount": 290,
-    "startupCount": 78,
-    "lastCrawledAt": "2026-12-03T20:02:09.004656+00:00"
-  },
-  {
-    "id": "conf-ils-2026",
-    "title": "ILS2026 - Innovation Leaders Summit (イノベーションリーダーズサミット)",
-    "venue": "虎ノ門ヒルズ森タワー",
-    "city": "東京",
-    "region": "関東",
-    "eventType": "スタートアップ特化サミット",
-    "hall": "虎ノ門ヒルズフォーラム / 特設ブース会場",
-    "startDate": "2026-11-30",
-    "endDate": "2026-12-03",
-    "officialUrl": "https://app.ils.tokyo/summit/programs?c=booth",
-    "floorMapUrl": "https://app.ils.tokyo/summit/programs?c=booth",
-    "description": "アジア最大級のオープンイノベーションサミット。大手企業と有望スタートアップの事業共創・マッチングの場。NEDO注目イノベーション、農水省SBIR、日本公庫厳選、海外（韓国・台湾・豪州）成長スタートアップ等174社がブース出展。",
-    "organizer": "ILS実行委員会 (プロジェクトニッポン)",
-    "startupRelevanceScore": 5,
-    "status": "出展社公表済",
-    "exhibitorCount": 174,
-    "startupCount": 174,
-    "lastCrawledAt": "2026-12-03 20:02:09"
+    "lastCrawledAt": "2026-12-05 01:28:11"
   },
   {
     "id": "venue-pacifico-smart-energy-2027",
@@ -201,7 +165,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 850,
     "startupCount": 125,
-    "lastCrawledAt": "2026-12-03 20:02:09"
+    "lastCrawledAt": "2026-12-05 01:28:11"
   },
   {
     "id": "venue-intex-monodukuri-2027",
@@ -220,7 +184,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 1100,
     "startupCount": 140,
-    "lastCrawledAt": "2026-12-03 20:02:09"
+    "lastCrawledAt": "2026-12-05 01:28:11"
   },
   {
     "id": "cal-station-ai-monthly-pitch-2027",
@@ -242,7 +206,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 6,
     "startupCount": 6,
-    "lastCrawledAt": "2026-12-03 20:02:09"
+    "lastCrawledAt": "2026-12-05 01:28:11"
   },
   {
     "id": "cal-quintbridge-kansai-demo-2026",
@@ -264,29 +228,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 7,
     "startupCount": 7,
-    "lastCrawledAt": "2026-12-03 20:02:09"
-  },
-  {
-    "id": "cal-shibuya-qws-pitch-2026",
-    "title": "SHIBUYA QWS PITCH - Next Urban & Living Tech",
-    "venue": "渋谷スクランブルスクエア (SHIBUYA QWS)",
-    "city": "東京",
-    "region": "関東",
-    "eventType": "小規模ピッチ・デモデイ",
-    "sourceType": "スタートアップカレンダー",
-    "isSmallPitch": true,
-    "hall": "15F スクランブルホール",
-    "startDate": "2026-12-03",
-    "endDate": "2026-12-03",
-    "officialUrl": "https://shibuya-qws.com/",
-    "floorMapUrl": "https://shibuya-qws.com/",
-    "description": "渋谷直結の共創施設QWSで開催される、都市生活・空間体験・次世代ウェルネスをテーマにしたマンスリーピッチ。大学研究室発のスピンオフベンチャーが多数登壇。",
-    "organizer": "東急株式会社 / 渋谷キューズ実行委員会",
-    "startupRelevanceScore": 4,
-    "status": "出展社公表済",
-    "exhibitorCount": 6,
-    "startupCount": 6,
-    "lastCrawledAt": "2026-12-03 20:02:09"
+    "lastCrawledAt": "2026-12-05 01:28:11"
   },
   {
     "id": "mkm-8953",
@@ -301,7 +243,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099777+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060365+00:00"
   },
   {
     "id": "mkm-8941",
@@ -316,7 +258,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099744+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060340+00:00"
   },
   {
     "id": "mkm-8990",
@@ -331,7 +273,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099761+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060352+00:00"
   },
   {
     "id": "mkm-8977",
@@ -346,7 +288,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099728+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060327+00:00"
   },
   {
     "id": "mkm-8913",
@@ -361,7 +303,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099676+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060285+00:00"
   },
   {
     "id": "mkm-8981",
@@ -376,7 +318,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099694+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060300+00:00"
   },
   {
     "id": "mkm-8942",
@@ -391,7 +333,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099712+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060313+00:00"
   },
   {
     "id": "mkm-8949",
@@ -406,7 +348,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099658+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060272+00:00"
   },
   {
     "id": "mkm-8943",
@@ -421,7 +363,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099637+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060256+00:00"
   },
   {
     "id": "mkm-8946",
@@ -436,7 +378,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099617+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060240+00:00"
   },
   {
     "id": "mkm-8933",
@@ -451,7 +393,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099595+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060225+00:00"
   },
   {
     "id": "mkm-8959",
@@ -466,7 +408,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099546+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060193+00:00"
   },
   {
     "id": "mkm-8968",
@@ -481,7 +423,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099574+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060210+00:00"
   },
   {
     "id": "mkm-8911",
@@ -496,7 +438,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099504+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060161+00:00"
   },
   {
     "id": "mkm-8922",
@@ -511,7 +453,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099525+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060178+00:00"
   },
   {
     "id": "mkm-8923",
@@ -526,7 +468,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099480+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060144+00:00"
   },
   {
     "id": "mkm-8924",
@@ -541,7 +483,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099460+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060130+00:00"
   },
   {
     "id": "mkm-8961",
@@ -556,7 +498,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099439+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060113+00:00"
   },
   {
     "id": "mkm-8921",
@@ -571,7 +513,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099412+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060092+00:00"
   },
   {
     "id": "mkm-8956",
@@ -586,6 +528,6 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-03T20:02:08.099356+00:00"
+    "lastCrawledAt": "2026-12-05T01:28:11.060056+00:00"
   }
 ]
