@@ -16,7 +16,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 190,
     "startupCount": 170,
-    "lastCrawledAt": "2026-12-05 01:28:11"
+    "lastCrawledAt": "2026-12-06 00:42:09"
   },
   {
     "id": "conf-ivs-kyoto-2027",
@@ -35,7 +35,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 380,
     "startupCount": 350,
-    "lastCrawledAt": "2026-12-05 01:28:11"
+    "lastCrawledAt": "2026-12-06 00:42:09"
   },
   {
     "id": "conf-sushi-tech-2027",
@@ -54,7 +54,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 550,
     "startupCount": 500,
-    "lastCrawledAt": "2026-12-05 01:28:11"
+    "lastCrawledAt": "2026-12-06 00:42:09"
   },
   {
     "id": "conf-icc-fukuoka-2027",
@@ -73,7 +73,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 160,
     "startupCount": 150,
-    "lastCrawledAt": "2026-12-05 01:28:11"
+    "lastCrawledAt": "2026-12-06 00:42:09"
   },
   {
     "id": "conf-deeptech-venture-summit-2027",
@@ -92,7 +92,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 120,
     "startupCount": 85,
-    "lastCrawledAt": "2026-12-05 01:28:11"
+    "lastCrawledAt": "2026-12-06 00:42:09"
   },
   {
     "id": "conf-care-show-japan-2027",
@@ -111,7 +111,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 380,
     "startupCount": 88,
-    "lastCrawledAt": "2026-12-05 01:28:11"
+    "lastCrawledAt": "2026-12-06 00:42:09"
   },
   {
     "id": "tbs-japan-build",
@@ -127,7 +127,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 650,
     "startupCount": 88,
-    "lastCrawledAt": "2026-12-05T01:28:11.875767+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:09.252851+00:00"
   },
   {
     "id": "conf-plug-and-play-japan-2026-winter",
@@ -146,7 +146,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 110,
     "startupCount": 105,
-    "lastCrawledAt": "2026-12-05 01:28:11"
+    "lastCrawledAt": "2026-12-06 00:42:09"
   },
   {
     "id": "venue-pacifico-smart-energy-2027",
@@ -165,7 +165,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 850,
     "startupCount": 125,
-    "lastCrawledAt": "2026-12-05 01:28:11"
+    "lastCrawledAt": "2026-12-06 00:42:09"
   },
   {
     "id": "venue-intex-monodukuri-2027",
@@ -184,7 +184,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 1100,
     "startupCount": 140,
-    "lastCrawledAt": "2026-12-05 01:28:11"
+    "lastCrawledAt": "2026-12-06 00:42:09"
   },
   {
     "id": "cal-station-ai-monthly-pitch-2027",
@@ -206,7 +206,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 6,
     "startupCount": 6,
-    "lastCrawledAt": "2026-12-05 01:28:11"
+    "lastCrawledAt": "2026-12-06 00:42:09"
   },
   {
     "id": "cal-quintbridge-kansai-demo-2026",
@@ -228,7 +228,22 @@
     "status": "出展社公表済",
     "exhibitorCount": 7,
     "startupCount": 7,
-    "lastCrawledAt": "2026-12-05 01:28:11"
+    "lastCrawledAt": "2026-12-06 00:42:09"
+  },
+  {
+    "id": "mkm-8947",
+    "title": "冬スポ‼WINTER SPORTS FESTA season26",
+    "venue": "幕張メッセ",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-24",
+    "officialUrl": "https://www.m-messe.co.jp/event/detail/8947",
+    "description": "幕張メッセ開催イベント（区分: 即売会）",
+    "organizer": "幕張メッセ出展者",
+    "startupRelevanceScore": 2,
+    "status": "スケジュール確定",
+    "exhibitorCount": 50,
+    "startupCount": 5,
+    "lastCrawledAt": "2026-12-06T00:42:08.329378+00:00"
   },
   {
     "id": "mkm-8953",
@@ -243,7 +258,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060365+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329351+00:00"
   },
   {
     "id": "mkm-8941",
@@ -258,7 +273,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060340+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329311+00:00"
   },
   {
     "id": "mkm-8990",
@@ -273,7 +288,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060352+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329331+00:00"
   },
   {
     "id": "mkm-8977",
@@ -288,7 +303,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060327+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329290+00:00"
   },
   {
     "id": "mkm-8913",
@@ -303,7 +318,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060285+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329223+00:00"
   },
   {
     "id": "mkm-8981",
@@ -318,7 +333,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060300+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329248+00:00"
   },
   {
     "id": "mkm-8942",
@@ -333,7 +348,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060313+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329270+00:00"
   },
   {
     "id": "mkm-8949",
@@ -348,7 +363,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060272+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329204+00:00"
   },
   {
     "id": "mkm-8943",
@@ -363,7 +378,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060256+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329186+00:00"
   },
   {
     "id": "mkm-8946",
@@ -378,7 +393,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060240+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329172+00:00"
   },
   {
     "id": "mkm-8933",
@@ -393,7 +408,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060225+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329155+00:00"
   },
   {
     "id": "mkm-8959",
@@ -408,7 +423,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060193+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329122+00:00"
   },
   {
     "id": "mkm-8968",
@@ -423,7 +438,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060210+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329140+00:00"
   },
   {
     "id": "mkm-8911",
@@ -438,7 +453,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060161+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329092+00:00"
   },
   {
     "id": "mkm-8922",
@@ -453,7 +468,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060178+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329107+00:00"
   },
   {
     "id": "mkm-8923",
@@ -468,7 +483,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060144+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329074+00:00"
   },
   {
     "id": "mkm-8924",
@@ -483,7 +498,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060130+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329058+00:00"
   },
   {
     "id": "mkm-8961",
@@ -498,22 +513,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060113+00:00"
-  },
-  {
-    "id": "mkm-8921",
-    "title": "IPF Japan 2026 国際プラスチックフェア",
-    "venue": "幕張メッセ",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-05",
-    "officialUrl": "https://www.m-messe.co.jp/event/detail/8921",
-    "description": "幕張メッセ開催イベント（区分: 展示会・見本市）",
-    "organizer": "幕張メッセ出展者",
-    "startupRelevanceScore": 2,
-    "status": "スケジュール確定",
-    "exhibitorCount": 50,
-    "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060092+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329038+00:00"
   },
   {
     "id": "mkm-8956",
@@ -528,6 +528,6 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-05T01:28:11.060056+00:00"
+    "lastCrawledAt": "2026-12-06T00:42:08.329003+00:00"
   }
 ]
