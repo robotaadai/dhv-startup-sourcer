@@ -16,7 +16,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 190,
     "startupCount": 170,
-    "lastCrawledAt": "2026-12-13 07:49:41"
+    "lastCrawledAt": "2026-12-14 08:25:00"
   },
   {
     "id": "conf-ivs-kyoto-2027",
@@ -35,7 +35,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 380,
     "startupCount": 350,
-    "lastCrawledAt": "2026-12-13 07:49:41"
+    "lastCrawledAt": "2026-12-14 08:25:00"
   },
   {
     "id": "conf-sushi-tech-2027",
@@ -54,7 +54,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 550,
     "startupCount": 500,
-    "lastCrawledAt": "2026-12-13 07:49:41"
+    "lastCrawledAt": "2026-12-14 08:25:00"
   },
   {
     "id": "conf-icc-fukuoka-2027",
@@ -73,7 +73,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 160,
     "startupCount": 150,
-    "lastCrawledAt": "2026-12-13 07:49:41"
+    "lastCrawledAt": "2026-12-14 08:25:00"
   },
   {
     "id": "conf-deeptech-venture-summit-2027",
@@ -92,7 +92,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 120,
     "startupCount": 85,
-    "lastCrawledAt": "2026-12-13 07:49:41"
+    "lastCrawledAt": "2026-12-14 08:25:00"
   },
   {
     "id": "conf-care-show-japan-2027",
@@ -111,7 +111,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 380,
     "startupCount": 88,
-    "lastCrawledAt": "2026-12-13 07:49:41"
+    "lastCrawledAt": "2026-12-14 08:25:00"
   },
   {
     "id": "venue-pacifico-smart-energy-2027",
@@ -130,7 +130,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 850,
     "startupCount": 125,
-    "lastCrawledAt": "2026-12-13 07:49:41"
+    "lastCrawledAt": "2026-12-14 08:25:00"
   },
   {
     "id": "venue-intex-monodukuri-2027",
@@ -149,7 +149,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 1100,
     "startupCount": 140,
-    "lastCrawledAt": "2026-12-13 07:49:41"
+    "lastCrawledAt": "2026-12-14 08:25:00"
   },
   {
     "id": "cal-station-ai-monthly-pitch-2027",
@@ -171,7 +171,82 @@
     "status": "出展社公表済",
     "exhibitorCount": 6,
     "startupCount": 6,
-    "lastCrawledAt": "2026-12-13 07:49:41"
+    "lastCrawledAt": "2026-12-14 08:25:00"
+  },
+  {
+    "id": "mkm-8983",
+    "title": "クリエイターEXPO X 2027",
+    "venue": "幕張メッセ",
+    "startDate": "2027-01-27",
+    "endDate": "2027-01-29",
+    "officialUrl": "https://www.m-messe.co.jp/event/detail/8983",
+    "description": "幕張メッセ開催イベント（区分: 展示会・見本市）",
+    "organizer": "幕張メッセ出展者",
+    "startupRelevanceScore": 2,
+    "status": "スケジュール確定",
+    "exhibitorCount": 50,
+    "startupCount": 5,
+    "lastCrawledAt": "2026-12-14T08:25:00.141106+00:00"
+  },
+  {
+    "id": "mkm-8960",
+    "title": "315 Production presents F@NTASTIC BATTLE FES ～Wanna step in～ 幕張公演",
+    "venue": "幕張メッセ",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-24",
+    "officialUrl": "https://www.m-messe.co.jp/event/detail/8960",
+    "description": "幕張メッセ開催イベント（区分: 音楽イベント）",
+    "organizer": "幕張メッセ出展者",
+    "startupRelevanceScore": 2,
+    "status": "スケジュール確定",
+    "exhibitorCount": 50,
+    "startupCount": 5,
+    "lastCrawledAt": "2026-12-14T08:25:00.141034+00:00"
+  },
+  {
+    "id": "mkm-8892",
+    "title": "Hype Like it!",
+    "venue": "幕張メッセ",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-24",
+    "officialUrl": "https://www.m-messe.co.jp/event/detail/8892",
+    "description": "幕張メッセ開催イベント（区分: 音楽イベント）",
+    "organizer": "幕張メッセ出展者",
+    "startupRelevanceScore": 2,
+    "status": "スケジュール確定",
+    "exhibitorCount": 50,
+    "startupCount": 5,
+    "lastCrawledAt": "2026-12-14T08:25:00.141051+00:00"
+  },
+  {
+    "id": "mkm-8957",
+    "title": "ブルアカふぇす!～ろっく・うぃず・みー♪～",
+    "venue": "幕張メッセ",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-24",
+    "officialUrl": "https://www.m-messe.co.jp/event/detail/8957",
+    "description": "幕張メッセ開催イベント（区分: イベント）",
+    "organizer": "幕張メッセ出展者",
+    "startupRelevanceScore": 2,
+    "status": "スケジュール確定",
+    "exhibitorCount": 50,
+    "startupCount": 5,
+    "lastCrawledAt": "2026-12-14T08:25:00.141069+00:00"
+  },
+  {
+    "id": "mkm-8950",
+    "title": "1月23日 看護学生就職セミナー 千葉会場",
+    "venue": "幕張メッセ",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-23",
+    "officialUrl": "https://www.m-messe.co.jp/event/detail/8950",
+    "description": "幕張メッセ開催イベント（区分: イベント）",
+    "organizer": "幕張メッセ出展者",
+    "startupRelevanceScore": 2,
+    "status": "スケジュール確定",
+    "exhibitorCount": 50,
+    "startupCount": 5,
+    "lastCrawledAt": "2026-12-14T08:25:00.141087+00:00"
   },
   {
     "id": "mkm-8947",
@@ -186,7 +261,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234315+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140991+00:00"
   },
   {
     "id": "mkm-8962",
@@ -201,7 +276,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234333+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.141010+00:00"
   },
   {
     "id": "mkm-8953",
@@ -216,7 +291,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234292+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140965+00:00"
   },
   {
     "id": "mkm-8941",
@@ -231,7 +306,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234257+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140904+00:00"
   },
   {
     "id": "mkm-8990",
@@ -246,7 +321,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234275+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140927+00:00"
   },
   {
     "id": "mkm-8977",
@@ -261,7 +336,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234220+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140887+00:00"
   },
   {
     "id": "mkm-8913",
@@ -276,7 +351,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234164+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140829+00:00"
   },
   {
     "id": "mkm-8981",
@@ -291,7 +366,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234184+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140850+00:00"
   },
   {
     "id": "mkm-8942",
@@ -306,7 +381,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234202+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140868+00:00"
   },
   {
     "id": "mkm-9009",
@@ -321,7 +396,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234120+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140784+00:00"
   },
   {
     "id": "mkm-8949",
@@ -336,7 +411,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234141+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140808+00:00"
   },
   {
     "id": "mkm-8943",
@@ -351,7 +426,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234102+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140760+00:00"
   },
   {
     "id": "mkm-8946",
@@ -366,7 +441,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234083+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140737+00:00"
   },
   {
     "id": "mkm-8933",
@@ -381,82 +456,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234062+00:00"
-  },
-  {
-    "id": "mkm-8959",
-    "title": "#コンパスフェス 10th ANNIVERSARY",
-    "venue": "幕張メッセ",
-    "startDate": "2026-12-13",
-    "endDate": "2026-12-13",
-    "officialUrl": "https://www.m-messe.co.jp/event/detail/8959",
-    "description": "幕張メッセ開催イベント（区分: イベント）",
-    "organizer": "幕張メッセ出展者",
-    "startupRelevanceScore": 2,
-    "status": "スケジュール確定",
-    "exhibitorCount": 50,
-    "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234003+00:00"
-  },
-  {
-    "id": "mkm-8968",
-    "title": "キャリタス就活フォーラム インターンシップ・キャリア 千葉会場",
-    "venue": "幕張メッセ",
-    "startDate": "2026-12-13",
-    "endDate": "2026-12-13",
-    "officialUrl": "https://www.m-messe.co.jp/event/detail/8968",
-    "description": "幕張メッセ開催イベント（区分: その他）",
-    "organizer": "幕張メッセ出展者",
-    "startupRelevanceScore": 2,
-    "status": "スケジュール確定",
-    "exhibitorCount": 50,
-    "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.234038+00:00"
-  },
-  {
-    "id": "mkm-8911",
-    "title": "マクハリハンドメイドフェスタ2026 supported by 千葉デザイナー学院",
-    "venue": "幕張メッセ",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-13",
-    "officialUrl": "https://www.m-messe.co.jp/event/detail/8911",
-    "description": "幕張メッセ開催イベント（区分: イベント）",
-    "organizer": "幕張メッセ出展者",
-    "startupRelevanceScore": 2,
-    "status": "スケジュール確定",
-    "exhibitorCount": 50,
-    "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.233957+00:00"
-  },
-  {
-    "id": "mkm-8922",
-    "title": "令和8年度計装士技術審査実地試験",
-    "venue": "幕張メッセ",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-13",
-    "officialUrl": "https://www.m-messe.co.jp/event/detail/8922",
-    "description": "幕張メッセ開催イベント（区分: その他）",
-    "organizer": "幕張メッセ出展者",
-    "startupRelevanceScore": 2,
-    "status": "スケジュール確定",
-    "exhibitorCount": 50,
-    "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.233981+00:00"
-  },
-  {
-    "id": "mkm-8923",
-    "title": "東京コミコン2026",
-    "venue": "幕張メッセ",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-13",
-    "officialUrl": "https://www.m-messe.co.jp/event/detail/8923",
-    "description": "幕張メッセ開催イベント（区分: イベント）",
-    "organizer": "幕張メッセ出展者",
-    "startupRelevanceScore": 2,
-    "status": "スケジュール確定",
-    "exhibitorCount": 50,
-    "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.233924+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140709+00:00"
   },
   {
     "id": "mkm-8956",
@@ -471,6 +471,6 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-13T07:49:41.233883+00:00"
+    "lastCrawledAt": "2026-12-14T08:25:00.140665+00:00"
   }
 ]
