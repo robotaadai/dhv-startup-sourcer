@@ -16,7 +16,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 190,
     "startupCount": 170,
-    "lastCrawledAt": "2026-12-20 22:02:06"
+    "lastCrawledAt": "2026-12-22 01:08:13"
   },
   {
     "id": "conf-ivs-kyoto-2027",
@@ -35,7 +35,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 380,
     "startupCount": 350,
-    "lastCrawledAt": "2026-12-20 22:02:06"
+    "lastCrawledAt": "2026-12-22 01:08:13"
   },
   {
     "id": "conf-sushi-tech-2027",
@@ -54,7 +54,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 550,
     "startupCount": 500,
-    "lastCrawledAt": "2026-12-20 22:02:06"
+    "lastCrawledAt": "2026-12-22 01:08:13"
   },
   {
     "id": "conf-icc-fukuoka-2027",
@@ -73,7 +73,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 160,
     "startupCount": 150,
-    "lastCrawledAt": "2026-12-20 22:02:06"
+    "lastCrawledAt": "2026-12-22 01:08:13"
   },
   {
     "id": "conf-deeptech-venture-summit-2027",
@@ -92,7 +92,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 120,
     "startupCount": 85,
-    "lastCrawledAt": "2026-12-20 22:02:06"
+    "lastCrawledAt": "2026-12-22 01:08:13"
   },
   {
     "id": "conf-care-show-japan-2027",
@@ -111,7 +111,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 380,
     "startupCount": 88,
-    "lastCrawledAt": "2026-12-20 22:02:06"
+    "lastCrawledAt": "2026-12-22 01:08:13"
   },
   {
     "id": "venue-pacifico-smart-energy-2027",
@@ -130,7 +130,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 850,
     "startupCount": 125,
-    "lastCrawledAt": "2026-12-20 22:02:06"
+    "lastCrawledAt": "2026-12-22 01:08:13"
   },
   {
     "id": "venue-intex-monodukuri-2027",
@@ -149,7 +149,7 @@
     "status": "出展社公表済",
     "exhibitorCount": 1100,
     "startupCount": 140,
-    "lastCrawledAt": "2026-12-20 22:02:06"
+    "lastCrawledAt": "2026-12-22 01:08:13"
   },
   {
     "id": "cal-station-ai-monthly-pitch-2027",
@@ -171,22 +171,22 @@
     "status": "出展社公表済",
     "exhibitorCount": 6,
     "startupCount": 6,
-    "lastCrawledAt": "2026-12-20 22:02:06"
+    "lastCrawledAt": "2026-12-22 01:08:13"
   },
   {
-    "id": "mkm-9016",
-    "title": "ONE PIECEカードゲーム エクストラチャンピオンシップ26-27​ Season 2 予選大会 マッチングバトル",
+    "id": "mkm-9019",
+    "title": "Chiba Innovation Hub(千葉県スタートアップ総合支援拠点事業)CHIBA REVERSE PITCH 2027",
     "venue": "幕張メッセ",
-    "startDate": "2027-01-24",
-    "endDate": "2027-01-24",
-    "officialUrl": "https://www.m-messe.co.jp/event/detail/9016",
+    "startDate": "2027-01-20",
+    "endDate": "2027-01-20",
+    "officialUrl": "https://www.m-messe.co.jp/event/detail/9019",
     "description": "幕張メッセ開催イベント（区分: イベント）",
     "organizer": "幕張メッセ出展者",
-    "startupRelevanceScore": 2,
+    "startupRelevanceScore": 3,
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239645+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503262+00:00"
   },
   {
     "id": "mkm-9015",
@@ -201,7 +201,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239578+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503305+00:00"
   },
   {
     "id": "mkm-8960",
@@ -216,7 +216,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239594+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503321+00:00"
   },
   {
     "id": "mkm-8892",
@@ -231,7 +231,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239606+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503331+00:00"
   },
   {
     "id": "mkm-8957",
@@ -246,22 +246,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239619+00:00"
-  },
-  {
-    "id": "mkm-8950",
-    "title": "1月23日 看護学生就職セミナー 千葉会場",
-    "venue": "幕張メッセ",
-    "startDate": "2027-01-23",
-    "endDate": "2027-01-23",
-    "officialUrl": "https://www.m-messe.co.jp/event/detail/8950",
-    "description": "幕張メッセ開催イベント（区分: イベント）",
-    "organizer": "幕張メッセ出展者",
-    "startupRelevanceScore": 2,
-    "status": "スケジュール確定",
-    "exhibitorCount": 50,
-    "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239631+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503358+00:00"
   },
   {
     "id": "mkm-8947",
@@ -276,7 +261,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239545+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503278+00:00"
   },
   {
     "id": "mkm-8962",
@@ -291,7 +276,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239558+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503290+00:00"
   },
   {
     "id": "mkm-8953",
@@ -306,7 +291,22 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239530+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503219+00:00"
+  },
+  {
+    "id": "mkm-9020",
+    "title": "ちば起業家大交流会",
+    "venue": "幕張メッセ",
+    "startDate": "2027-01-20",
+    "endDate": "2027-01-20",
+    "officialUrl": "https://www.m-messe.co.jp/event/detail/9020",
+    "description": "幕張メッセ開催イベント（区分: イベント）",
+    "organizer": "幕張メッセ出展者",
+    "startupRelevanceScore": 2,
+    "status": "スケジュール確定",
+    "exhibitorCount": 50,
+    "startupCount": 5,
+    "lastCrawledAt": "2026-12-22T01:08:12.503245+00:00"
   },
   {
     "id": "mkm-8941",
@@ -321,7 +321,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239500+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503194+00:00"
   },
   {
     "id": "mkm-8990",
@@ -336,7 +336,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239518+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503205+00:00"
   },
   {
     "id": "mkm-8977",
@@ -351,7 +351,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239480+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503182+00:00"
   },
   {
     "id": "mkm-8913",
@@ -366,7 +366,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239440+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503144+00:00"
   },
   {
     "id": "mkm-8981",
@@ -381,7 +381,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239453+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503158+00:00"
   },
   {
     "id": "mkm-8942",
@@ -396,7 +396,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239467+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503170+00:00"
   },
   {
     "id": "mkm-9009",
@@ -411,7 +411,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239412+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503114+00:00"
   },
   {
     "id": "mkm-8949",
@@ -426,7 +426,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239428+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503132+00:00"
   },
   {
     "id": "mkm-8943",
@@ -441,7 +441,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239398+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503099+00:00"
   },
   {
     "id": "mkm-8946",
@@ -456,7 +456,7 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239380+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503081+00:00"
   },
   {
     "id": "mkm-8956",
@@ -471,6 +471,6 @@
     "status": "スケジュール確定",
     "exhibitorCount": 50,
     "startupCount": 5,
-    "lastCrawledAt": "2026-12-20T22:02:06.239327+00:00"
+    "lastCrawledAt": "2026-12-22T01:08:12.503046+00:00"
   }
 ]
